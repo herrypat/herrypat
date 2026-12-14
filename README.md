@@ -1,6 +1,6 @@
 # Hey, I'm Herambh 👋
 
-I'm a Computer Engineering student who likes **building things and figuring out how they work**.
+I'm a Computer Science  student who likes **building things and making life simpler and easier with it**.
 
 ### Currently learning
 
