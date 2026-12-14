@@ -2,6 +2,8 @@
 
 I'm a Computer Science  student who likes **building things and making life simpler and easier with it**.
 
+https://herrypat.github.io/Portfolio/
+
 ### Currently learning
 
 *  Web & APIs
